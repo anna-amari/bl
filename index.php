@@ -10,6 +10,7 @@ $pageTitle = "All for BL";
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -70,6 +71,45 @@ $pageTitle = "All for BL";
   </div>
 </section>
 
+<!-- BL Favorites Section -->
+<section class="bl-section">
+  <h2 class="section-title">All The Time Fave BL</h2>
+  
+  <div class="bl-grid">
+    <div class="bl-item">
+      <div class="image-placeholder">
+        <img src="https://i.pinimg.com/736x/55/2c/37/552c378004f08374d090ae4c4b9df308.jpg" alt="Revenged Love BL Series">
+      </div>
+      <h3>Revenged Love</h3>
+      <p>A rich man with a big snake and my forever always sulking baby, WeiWei.</p>
+    </div>
+
+    <div class="bl-item">
+      <div class="image-placeholder">
+        <img src="https://i.pinimg.com/736x/ad/c0/c6/adc0c67665e612d6e2de6ab467a3ee3d.jpg" alt="Khemjira BL Series">
+      </div>
+      <h3>Khemjira</h3>
+      <p>A shaman and a boy who is cursed all his life and destined to die at 21.</p>
+    </div>
+
+    <div class="bl-item">
+      <div class="image-placeholder">
+        <img src="https://i.pinimg.com/1200x/c5/3c/15/c53c1522a51d413cdffc695811f25ef3.jpg" alt="2gether The Series BL">
+      </div>
+      <h3>2gether The Series</h3>
+      <p>A fake relationship turns real between two popular university students in this sweet campus romance.</p>
+    </div>
+    
+    <div class="bl-item">
+      <div class="image-placeholder">
+        <img src="https://i.pinimg.com/1200x/a7/a5/fc/a7a5fc56e005722c2f8d8620aa9c0342.jpg" alt="Bad Buddy BL Series">
+      </div>
+      <h3>Bad Buddy</h3>
+      <p>Neighbors from rival families become unlikely roommates and discover unexpected love against all odds.</p>
+    </div>
+  </div>
+</section>
+
 <!-- Dream Destination Section -->
 <section class="dream-destination">
   <h2 class="section-title">Dream Destination</h2>
@@ -91,16 +131,16 @@ $pageTitle = "All for BL";
       <img src="https://i.pinimg.com/736x/af/14/e1/af14e143bf6915b6ef27f8960747ea9f.jpg" alt="Destination 4">
     </div>
     <div class="destination-card">
-      <img src="https://i.pinimg.com/1200x/94/e0/8e/94e08e6d0b4f70a7c7b3fdd01ff27cb7.jpg" alt="Destination 5">
+      <img src="https://i.pinimg.com/1200x/47/b9/e0/47b9e0e218a5d53905583e2989244b3a.jpg" alt="Destination 5">
     </div>
     <div class="destination-card">
-      <img src="https://i.pinimg.com/1200x/0a/d0/74/0ad0749b4478a8463cfb4c9b0c27fc97.jpg" alt="Destination 6">
+      <img src="https://i.pinimg.com/1200x/32/bd/d2/32bdd28530afb0ae08fe88e0616d9688.jpg" alt="Destination 6">
     </div>
      <div class="destination-card">
-      <img src="https://i.pinimg.com/1200x/fd/7b/ec/fd7becf818dc6a4be682b5dc77a5b1e3.jpg" alt="Destination 5">
+      <img src="https://i.pinimg.com/736x/0c/07/82/0c07821dd03db80d0ccee666e2ec8432.jpg" alt="Destination 5">
     </div>
     <div class="destination-card">
-      <img src="https://i.pinimg.com/736x/b6/ac/7a/b6ac7a0c954b0fe7af8dfa12edadcc0e.jpg" alt="Destination 6">
+      <img src="https://i.pinimg.com/1200x/12/2e/ef/122eefd9d9c2f7ef7cc3a1bd394d946b.jpg" alt="Destination 6">
     </div>
 </div>
 </section>
@@ -144,13 +184,11 @@ $pageTitle = "All for BL";
 </section>
   <!-- Social -->
   <div class="social-icons">
-    <a href="mailto:annamarietaduran44@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+    <a href="mailto:live.aela.amari@com" title="Email"><i class="fas fa-envelope"></i></a>
    </div>
  
 
-  <footer>
-    <p>&copy; 2025 Amari</p>
-  </footer>
+  
 
 
   <!-- Scripts -->

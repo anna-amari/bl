@@ -206,6 +206,125 @@
     background: #d785c3;
   }
 
+/* BL Section Styling */
+.bl-section {
+  padding: 10px;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-radius: 10px;
+  background-color: white;
+}
+
+.bl-section .section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #3462b0ff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* BL Grid Layout - 4 items in one row */
+.bl-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  justify-content: center;
+  align-items: stretch;
+}
+
+/* BL Item Styling */
+.bl-item {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.bl-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.image-placeholder img {
+  width: 100%;
+  height: 150%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.bl-item:hover .image-placeholder img {
+  transform: scale(1.05);
+}
+.bl-item h3 {
+  font-size: 1.3rem;
+  margin: 1.5rem 1rem 0.5rem;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  min-height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600; /* Makes it semi-bold */
+  text-align: center; /* Backup for if flexbox fails */
+  padding: 0 0.5rem; /* Prevents text from touching edges */
+}
+
+.bl-item p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+  margin: 0 1rem 1.5rem;
+  padding: 0 0.5rem;
+  flex-grow: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .bl-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .image-placeholder {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bl-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+  
+  .bl-section {
+    padding: 2rem 1rem;
+  }
+  
+  .bl-section .section-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  
+  .image-placeholder {
+    height: 300px;
+  }
+}
+
   /* Projects */
   main {
     padding: 40px 20px;
